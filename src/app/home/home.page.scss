@@ -1,0 +1,101 @@
+// Paleta de color
+$db-orange: #FF9800;
+$db-dark-blue: #1A237E;
+$db-yellow: #FFEB3B;
+$db-red: #D32F2F;
+
+ion-content {
+    --background: #fdf6e3; 
+}
+
+// Clima en el Toolbar
+#clima-texto {
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+// Buscador "Cápsula Corp" boniss
+ion-item {
+    --background: #fff;
+    --border-radius: 50px;
+    margin: 15px;
+    border: 3px solid $db-dark-blue;
+    box-shadow: 0 4px 0px $db-dark-blue;
+
+    ion-input {
+        --padding-start: 20px;
+        font-weight: 600;
+        color: $db-dark-blue;
+    }
+}
+
+// Contenedor de la Tabla
+.table-container {
+    margin: 15px;
+    border-radius: 15px;
+    overflow-x: auto;
+    border: 4px solid $db-dark-blue;
+    background: rgb(30, 0, 255);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+    thead {
+        tr {
+            background-color: $db-dark-blue;
+            color: $db-yellow;
+            
+            th {
+                padding: 15px;
+                text-transform: uppercase;
+                font-family: 'Arial Black', sans-serif;
+                font-size: 0.9rem;
+                letter-spacing: 1px;
+                border-bottom: 4px solid $db-orange;
+            }
+        }
+    }
+
+    tbody {
+        #tabla-cuerpo {
+            tr {
+                border-bottom: 1px solid #eee;
+                
+                td {
+                    padding: 15px;
+                    text-align: center;
+                    color: #000000 !important; 
+                    font-size: 1rem;
+                    font-weight: 700;
+                    vertical-align: middle;
+
+                    img {
+                        width: 70px;
+                        height: auto;
+                        filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.2));
+                    }
+
+                    b {
+                        color: $db-red !important;
+                        font-size: 1.1rem;
+                        display: block;
+                        margin-bottom: 4px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Botón de Noticias
+#btn-noticias {
+    margin: 30px 20px;
+    --border-radius: 12px;
+    --background: #{$db-red};
+    font-weight: 900;
+    height: 55px;
+}

@@ -1,0 +1,7 @@
+{
+  "name": "frontend-enfoque",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
